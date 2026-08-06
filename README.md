@@ -339,6 +339,30 @@ Execute os arquivos na seguinte ordem:
 
 4. notebooks/3_analise.ipynb
 ```
+---
+
+# Controle de Versão e Organização do GitHub
+
+O desenvolvimento do projeto foi realizado utilizando Git e GitHub como ferramentas de controle de versão.
+
+A organização do repositório foi estruturada utilizando branches para separar as etapas de desenvolvimento, permitindo maior organização, rastreabilidade das alterações e aplicação de boas práticas de versionamento.
+
+## Estratégia de Branches
+
+As principais branches utilizadas no desenvolvimento foram:
+
+- `main`: versão final e estável do projeto;
+- `feature/modelagem`: desenvolvimento da estrutura do banco de dados e modelagem relacional;
+- `feature/extracao`: implementação do processo de extração dos dados;
+- `feature/transformacao`: desenvolvimento das etapas de limpeza e transformação;
+- `feature/analise`: construção das análises exploratórias e visualizações;
+- `feature/documentacao`: elaboração e atualização da documentação do projeto.
+
+## Histórico de Desenvolvimento
+
+Os commits foram organizados de acordo com as etapas de evolução do projeto, permitindo acompanhar a implementação das funcionalidades desde a criação da estrutura inicial até a documentação final.
+
+Essa organização demonstra a aplicação de práticas de desenvolvimento colaborativo e gerenciamento de código utilizando Git.
 
 ---
 
